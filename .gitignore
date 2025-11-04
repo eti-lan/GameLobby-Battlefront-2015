@@ -1,0 +1,8 @@
+.vscode
+.vs
+Kyber/vs.
+.idea
+build
+cmake-build-debug
+cmake-build-release
+/Release_Output
